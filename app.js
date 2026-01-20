@@ -8,6 +8,7 @@ app.get(["/","/home","/menu"], (req, res) => {
 app.get('/query',(req,res)=>{
     res.send(req.query)
 })
+// this after the first commit to git
 
 app.get("/async", async (req, res) => {
   const data = await Promise.resolve("Hello async");
